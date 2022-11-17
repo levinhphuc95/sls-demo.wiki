@@ -65,6 +65,7 @@ Resources are AWS infrastructure components which your functions use such as:
 
 Serverless Framework can deploy functions and their events, but also AWS resources
 
+![image](https://user-images.githubusercontent.com/72752302/202376165-927e37ad-83c5-41d9-a4bd-5918e8c7c714.png)
 
 ### Services
 A service is the Framework's unit of organization. You can think of it as a project file, though you can have multiple services for a single application.
